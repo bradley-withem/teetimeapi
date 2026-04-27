@@ -1,0 +1,37 @@
+{
+  "name": "teetime-api",
+  "version": "1.0.0",
+  "description": "Tee Time Booking API",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bradley-withem/teetimeapi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bradley-withem/teetimeapi/issues"
+  },
+  "homepage": "https://github.com/bradley-withem/teetimeapi#readme",
+  "dependencies": {
+    "@prisma/client": "^7.8.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.14",
+    "prisma": "^7.8.0",
+    "supertest": "^6.3.3"
+  }
+}
